@@ -1,7 +1,6 @@
-# 美崙公園地下停車場｜發表會版
+# 美崙公園地下停車場簡報
 
-一鏡到底的 3D 互動簡報，單一 HTML 檔。
+- [發表會版（3D 互動）](https://csps343601.github.io/meilun-park-parking/)
+- [簡報版](https://csps343601.github.io/meilun-park-parking/slides.html)
 
-- 空白鍵或 → 下一頁，← 上一頁，F 全螢幕
-- 建議使用 Chrome 或 Edge
-- 3D 模型為示意，非依比例
+空白鍵或 → 下一頁，← 上一頁。建議使用 Chrome 或 Edge。3D 模型為示意，非依比例。
